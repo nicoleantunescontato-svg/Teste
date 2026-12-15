@@ -125,6 +125,17 @@
     background: rgba(224,122,79,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e07a4f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat;
   }
 
+  .cost-card .tag {
+    display: inline-block; font-size: .75rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: .06em;
+    background: rgba(224,122,79,.15); color: var(--accent-2);
+    padding: 4px 12px; border-radius: 999px; margin-bottom: 16px;
+  }
+  .cost-card .tag-muted { background: var(--line); color: var(--muted); }
+  .cost-fixed { border-color: rgba(224,122,79,.45); }
+  .card .cost-value { font-size: 2.2rem; font-weight: 800; color: var(--text) !important; letter-spacing: -0.02em; margin: 4px 0 10px; }
+  .card .cost-value small { font-size: 1rem; font-weight: 500; color: var(--muted); }
+
   .alt { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
   /* Oferta */
@@ -288,6 +299,29 @@
   </div>
 </section>
 
+<!-- ============ CUSTOS ============ -->
+<section id="custos">
+  <div class="wrap">
+    <span class="eyebrow">Transparência</span>
+    <h2>Quanto custa manter seus sistemas</h2>
+    <p class="lead">Sem surpresa: estes são os custos das ferramentas que você vai usar, além do aulão.</p>
+    <div class="grid-2 costs">
+      <div class="card cost-card cost-fixed">
+        <span class="tag">Fixo essencial</span>
+        <h3>Claude Code</h3>
+        <p class="cost-value">US$ 20<small>/mês</small></p>
+        <p>A assinatura do Claude, onde a IA cria o seu sistema. É o único custo obrigatório.</p>
+      </div>
+      <div class="card cost-card">
+        <span class="tag tag-muted">Possível · depende do projeto</span>
+        <h3>Base de dados</h3>
+        <p class="cost-value">US$ 25<small>/mês</small></p>
+        <p>Só é necessária quando o sistema precisa guardar muitas informações, como clientes, pedidos e cadastros. No aulão você aprende quando ela vale a pena.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ OFERTA ============ -->
 <section id="oferta">
   <div class="wrap center">
@@ -339,6 +373,10 @@
       <details>
         <summary>Quais são as formas de pagamento?</summary>
         <p>Você pode pagar R$ 497 à vista ou parcelar em até 12x de R$ 49,70. Os detalhes são combinados pelo WhatsApp na hora da compra.</p>
+      </details>
+      <details>
+        <summary>Vou ter outros gastos além do aulão?</summary>
+        <p>O único custo fixo é a assinatura do Claude Code, de US$ 20 por mês. Dependendo do projeto, você pode precisar de uma base de dados, por cerca de US$ 25 por mês. Muitos sistemas funcionam sem ela.</p>
       </details>
       <details>
         <summary>Como recebo o acesso?</summary>
